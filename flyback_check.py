@@ -1,4 +1,4 @@
-"""ACDC/2 evidence checker. Standard library, Python >= 3.9. See ACDC设计指南.md §0."""
+"""ACDC/2 evidence checker. Standard library, Python >= 3.9. See 隔离反激设计指南.md §0."""
 import hashlib
 import itertools
 import json
@@ -196,7 +196,7 @@ def check(plan_path, report_path):
 def main(argv):
     try:
         if len(argv) != 3:
-            raise ValueError("usage: python3 acdc_check.py plan.json report.json")
+            raise ValueError("usage: python3 flyback_check.py plan.json report.json")
         result = check(Path(argv[1]), Path(argv[2]))
     except (ValueError, KeyError, TypeError, IndexError, ArithmeticError, OSError, AttributeError, RuntimeError) as exc:
         result = {"status": "INVALID", "error": str(exc)}

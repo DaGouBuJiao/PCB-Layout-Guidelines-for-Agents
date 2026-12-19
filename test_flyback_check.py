@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from acdc_check import GATES, main, sha
+from flyback_check import GATES, main, sha
 
 
 def dump(path, data):
